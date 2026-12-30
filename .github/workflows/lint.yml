@@ -2,6 +2,7 @@ name: Mock Lint
 on:
   push:
     # Only when code changes
+    branches-ignore: ["pool/**"]
     paths:
       - "**.mjs"
   pull_request:
