@@ -1,0 +1,13 @@
+name: Mock Tests
+on:
+  push:
+    branches:
+      - main
+      - "**" # every branch
+permissions: {}
+jobs:
+  mock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - run: echo "mock"

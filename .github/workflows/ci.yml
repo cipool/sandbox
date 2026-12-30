@@ -1,0 +1,9 @@
+name: Mock CI
+on: [push, pull_request]
+permissions: {}
+jobs:
+  mock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - run: echo "mock"

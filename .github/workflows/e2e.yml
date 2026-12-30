@@ -1,0 +1,11 @@
+name: Mock E2E
+on:
+  push:
+    branches-ignore: [docs/**]
+permissions: {}
+jobs:
+  mock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - run: echo "mock"

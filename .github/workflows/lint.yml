@@ -1,0 +1,14 @@
+name: Mock Lint
+on:
+  push:
+    # Only when code changes
+    paths:
+      - "**.mjs"
+  pull_request:
+permissions: {}
+jobs:
+  mock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - run: echo "mock"
