@@ -1,5 +1,8 @@
 name: Mock CI
-on: [push, pull_request]
+on:
+  push:
+    branches-ignore: ["pool/**"]
+  pull_request:
 permissions: {}
 jobs:
   mock:
