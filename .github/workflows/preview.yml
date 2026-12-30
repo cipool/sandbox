@@ -1,0 +1,9 @@
+name: Mock Preview
+on: create
+permissions: {}
+jobs:
+  mock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - run: echo "mock"

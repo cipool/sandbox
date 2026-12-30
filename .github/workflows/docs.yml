@@ -1,0 +1,11 @@
+name: Mock Docs
+on:
+  push:
+    branches-ignore: ["pool/**"]
+permissions: {}
+jobs:
+  mock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - run: echo "mock"

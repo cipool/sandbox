@@ -1,0 +1,11 @@
+name: Mock Release
+on:
+  push:
+    tags: ["v*"]
+permissions: {}
+jobs:
+  mock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - run: echo "mock"
